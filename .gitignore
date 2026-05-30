@@ -1,0 +1,32 @@
+# 编译输出
+Objects/
+Listings/
+Debug/
+DebugConfig/
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.crf
+*.lnp
+*.htm
+*.sct
+*.dep
+*.iex
+*.bak
+*.lst
+*.tra
+*.tmp
+*.uvguix.*
+JLinkLog.txt
+
+# IDE
+*.uvoptx
+*.uvgui.*
+*.scvd
+
+# 系统
+.DS_Store
+Thumbs.db
